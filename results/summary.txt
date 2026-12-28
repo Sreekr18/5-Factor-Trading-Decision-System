@@ -1,0 +1,42 @@
+Buy the calm pullback - backtest summary
+Reliance Industries (NSE), daily data, Rs 100,000 start
+
+Development period: 2023-01-01 to 2025-06-30
+  Final equity      Rs 103,879.99  (profit Rs 3,879.99, +3.88%)
+  Trades            14   win rate 57.1%
+  Average win/loss  Rs 1,204.02 / Rs -958.70
+  Best/worst trade  Rs 1,938.63 / Rs -1,675.73
+  Largest drawdown  4.55%
+  Trading costs     Rs 1,129.21 (already deducted)
+  Time in market    41.3% of days
+  Monthly target    +1.0% hit in 4 of 30 months
+  Buy and hold      +28.40% over the same period (fully invested, before costs)
+  Profit by year    2023: Rs 2,813, 2024: Rs 905, 2025: Rs 161
+
+Unseen test period: 2025-07-01 to 2026-12-24
+  Final equity      Rs 97,087.59  (profit Rs -2,912.41, -2.91%)
+  Trades            6   win rate 16.7%
+  Average win/loss  Rs 1,076.55 / Rs -797.79
+  Best/worst trade  Rs 1,076.55 / Rs -1,057.20
+  Largest drawdown  3.55%
+  Trading costs     Rs 460.98 (already deducted)
+  Time in market    25.6% of days
+  Monthly target    +1.0% hit in 1 of 18 months
+  Buy and hold      -17.41% over the same period (fully invested, before costs)
+  Profit by year    2025: Rs 375, 2026: Rs -3,288
+
+Factor check (development period, one factor off):
+  none (full system)   profit Rs   3,879.99   trades  14   win rate  57.1%   max drawdown 4.55%
+  trend                profit Rs   1,514.16   trades  23   win rate  47.8%   max drawdown 5.68%
+  momentum             profit Rs   2,603.29   trades  13   win rate  61.5%   max drawdown 5.20%
+  volume               profit Rs   4,151.73   trades  14   win rate  57.1%   max drawdown 4.54%
+  volatility           profit Rs   4,468.57   trades  14   win rate  64.3%   max drawdown 4.53%
+  pullback             profit Rs   4,323.16   trades  14   win rate  57.1%   max drawdown 4.53%
+
+Latest day in the data: 2026-12-24, close Rs 1,228.80
+Score: -25 out of 100  ->  SELL / stay out (score too weak)
+  trend        +0  trend is mixed, no clear direction
+  momentum    -25  RSI 30 is weak or overdone
+  volume       +0  volume is normal (0.6x)
+  volatility  +15  daily movement is normal (ATR 2.0% of price)
+  pullback    -15  price is 12.3% below the 20-day high, falling knife

@@ -1,0 +1,2 @@
+date,close,score,decision,equity,reason
+2026-12-24,1228.8,-25,STAY OUT,100000,"trend +0 (trend is mixed, no clear direction); momentum -25 (RSI 30 is weak or overdone); volume +0 (volume is normal (0.6x)); volatility +15 (daily movement is normal (ATR 2.0% of price)); pullback -15 (price is 12.3% below the 20-day high, falling knife)"

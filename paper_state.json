@@ -1,0 +1,21 @@
+{
+  "cash": 100000,
+  "shares": 0,
+  "entry_date": null,
+  "entry_price": null,
+  "stop": null,
+  "target": null,
+  "total_paid": null,
+  "buy_cost": null,
+  "entry_score": null,
+  "entry_reason": null,
+  "pending": null,
+  "pending_score": -25,
+  "pending_reason": "trend +0 (trend is mixed, no clear direction); momentum -25 (RSI 30 is weak or overdone); volume +0 (volume is normal (0.6x)); volatility +15 (daily movement is normal (ATR 2.0% of price)); pullback -15 (price is 12.3% below the 20-day high, falling knife)",
+  "wait_days": 0,
+  "losses_in_a_row": 0,
+  "peak_equity": 100000,
+  "stopped_for_good": false,
+  "last_processed": "2026-12-24",
+  "started": "2026-12-24"
+}
